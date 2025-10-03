@@ -1,0 +1,148 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  border: none;
+  outline: none;
+}
+
+.video-back {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures the video covers the screen */
+  z-index: -1; /* Sends the video behind other content */
+}
+.wrapper {
+  width: 90%;
+  max-width: 25em;
+  z-index:2;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  left: 50%;
+  top: 50%;
+  padding: 2em;
+  margin-top:20px;
+  border-radius: 0.8em;
+  background-color:rgba(88, 131, 131, 0.3);
+ 
+}
+label{
+  color:#a7d8f1;
+}
+
+.app-details {
+  display: flex;
+  align-items: centre;
+  flex-direction: column;
+  z-index:3;
+}
+.app-icon {
+  width: 9.37em;
+  z-index:3;
+}
+.app-title{
+  position: absolute;
+  top:10%;
+  left:50%;
+  transform: translate(-50%,-50%);
+  color:rgb(187, 236, 251);
+  font-size:3rem;
+  text-shadow: 2px 2px 4px rgb(0,0,0,0.7);
+  
+}
+label {
+  display: block;
+  font-weight: 600;
+  z-index:3;
+}
+input#amount {
+  font-weight: 600;
+  font-size: 1.2em;
+  display: block;
+  width: 100%;
+  /* border-bottom: 2px solid #02002c; */
+  color: rgba(10, 16, 16, 1) ;
+  background-color:rgba(157, 246, 247, 0.4);
+  margin-bottom: 2em;
+  padding: 0.5em;
+  z-index:3;
+}
+
+input#amount:focus {
+  color: #f5f7f8;
+  border-color: #073d54;
+  z-index:3;
+}
+.dropdowns {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+  z-index:3;
+  
+}
+select {
+  width: 100%;
+  padding: 0.6em;
+  font-size: 1em;
+  font-weight:600;
+  border-radius: 0.2em;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  /* background-image: url("https://www.google.com/imgres?q=currency%20converter%20top%20images&imgurl=https%3A%2F%2Fwww.howtoisolve.com%2Fwp-content%2Fuploads%2F2022%2F04%2Fbest-currency-converter-apps.webp&imgrefurl=https%3A%2F%2Fwww.howtoisolve.com%2Fbest-currency-converter-apps-for-iphone-ipad%2F&docid=DjLxjc81zY38BM&tbnid=wO6r0M7v2IZ8VM&vet=12ahUKEwiH1MD-rKGKAxVHna8BHSIqHwwQM3oECCEQAA..i&w=2200&h=1440&hcb=2&ved=2ahUKEwiH1MD-rKGKAxVHna8BHSIqHwwQM3oECCEQAA"); */
+  background-color: rgba(19, 125, 135, 0.4) ;
+  color:rgba(157, 246, 247, 0.9);
+  background-repeat: no-repeat;
+  background-position: right 15px top 50%, center;
+  background-size: 20px 20px;
+  isolation:isolate;
+  z-index:3;
+}
+select:hover{
+  background-color:#06494a;
+  color:#73f2fe;
+}
+select option {
+  background-color: rgba(166, 243, 243, 0.4) ;
+  color: #274851;
+  z-index:3;
+}
+button {
+  font-size: 1em;
+  width: 100%;
+  background-color: rgba(19, 125, 135, 0.4) ;
+  padding: 1em 0;
+  margin-top: 2em;
+  border-radius: 0.3em;
+  color:rgba(157, 246, 247, 0.9);
+  font-weight: 600;
+  z-index:3;
+}
+button:hover{
+  background-color:#06494a;
+  color:#73f2fe;
+}
+#convert-button{
+    width:100%;
+    padding:1em 0;
+    margin-top:2em;
+    z-index:3;
+    
+}
+
+#result {
+  font-size: 1.2em; 
+  font-weight: 700;
+  text-align: center;
+  margin-top: 1em;
+  color: rgba(10, 16, 16, 1) ;
+  background-color:rgba(157, 246, 247, 0.4);
+  padding: 0.8em 0;
+  z-index:3;
+}
+
